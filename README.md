@@ -37,7 +37,7 @@ O objetivo principal foi praticar **HTML5 e CSS3**, aplicando conceitos de **res
 
 ## 🔗 Links Importantes
 - [🌈 Protótipo no Figma](https://www.figma.com/file/3PiokoJj9IhGDnNiWAJbz7/DIO---Desafio-01?node-id=2%3A6)  
-- [🚀 Deploy da Landing Page](#)
+- [🚀 Deploy da Landing Page](https://tattianerl.github.io/trilha-css-desafio-01/)
 
 ---
 
