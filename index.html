@@ -1,9 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="PT-BR">
 <head>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@900&display=swap" rel="stylesheet">
   <title>Trilha de CSS - DIO</title>
 </head>
 <body>
@@ -14,7 +17,7 @@
       </div>
       <h1>Trilha de CSS da DIO</h1>
       <p>A nova Trilha de CSS da DIO está disponível. Acesse já e aprenda do zero como desenvolver sites profissionais.</p>
-      <button>Quero me inscrever</button>
+      <button><a href="https://www.dio.me/" target="_blank" rel="noopener noreferrer">Quero me inscrever</a></button>
     </div>
   </header>
   <main>
@@ -50,9 +53,15 @@
       </p>
     </section>
   </main>
-  <footer>
-    <img class="dio-logo" src="assets/images/dio-logo.png" title="Logotipo DIO com o texto make the change" alt="Logotipo DIO com o texto make the change">
-    <p>Acesse <a href="https://dio.me">dio.me</a> e se cadastre agora</p>
-  </footer>
+  <footer aria-label="Rodapé do site com logo e link para o site da DIO">
+  <img class="dio-logo"
+       src="assets/images/dio-logo.png"
+       title="Logotipo da DIO com a frase 'make the change'"
+       alt="Logotipo da DIO com a frase 'make the change'">
+  <p>
+    Acesse <a href="https://dio.me" target="_blank" rel="noopener noreferrer"><span class="span">dio.me</span></a> e se cadastre agora
+  </p>
+</footer>
+
 </body>
 </html>

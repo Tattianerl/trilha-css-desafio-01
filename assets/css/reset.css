@@ -1,0 +1,155 @@
+/* reset.css
+   Reset moderno baseado em práticas comuns:
+   - remove margens/paddings nativos
+   - define box-sizing
+   - normaliza elementos interativos
+   - melhora acessibilidade (prefers-reduced-motion)
+*/
+
+/* Box sizing universal (melhora controle de layout) */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Remover margens/paddings nativos e garantir fontes herdadas */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, menu, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+main, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+/* Melhora a renderização de texto */
+html {
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  line-height: 1.15; /* valor base */
+}
+
+/* Body básico */
+body {
+  min-height: 100vh;
+  background: #ffffff;
+  color: #000;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Links */
+a {
+  background-color: transparent;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Imagens responsivas */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Listas sem marcadores por padrão */
+ol, ul {
+  list-style: none;
+}
+
+/* Tabelas: colapsar bordas e normalizar */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* Form controls: remover estilos nativos, mas manter usabilidade */
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  outline: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+/* Restabelecer cursor para elementos interativos */
+button, [role="button"], input[type="button"], input[type="submit"] {
+  cursor: pointer;
+}
+
+/* Inputs e textareas — permitir redimensionamento somente vertical */
+textarea {
+  resize: vertical;
+}
+
+/* Headings: manter hierarquia visual controlada pelo CSS do projeto */
+h1, h2, h3, h4, h5, h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/* Quotes */
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after,
+q::before, q::after {
+  content: "";
+  content: none;
+}
+
+/* Hidden attribute */
+[hidden] {
+  display: none !important;
+}
+
+/* Focus visibility (boa prática de acessibilidade) */
+:focus {
+  outline: none;
+}
+:focus-visible { 
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+
+
+/* Reduzir/Desativar animações para usuários que preferem menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Utilitários básicos opcionais (removíveis) */
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
